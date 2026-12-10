@@ -96,7 +96,7 @@ window.HICAL_DATA = {
         { label: "Google Scholar", href: "https://scholar.google.com/citations?user=q24xX7AAAAAJ&hl=en&oi=ao" },
         { label: "LinkedIn", href: "https://www.linkedin.com/in/anirudh-lakshmi-narasimha-prasad" }
       ],
-      image: ""
+      image: "Headshot_Anirudh.png"
     }
   ],
 
