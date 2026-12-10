@@ -104,9 +104,9 @@ window.HICAL_DATA = {
     {
       year: "New",
       title: "Topology of Shock-Wave/Boundary-Layer Interaction over Axisymmetric Bodies at Incidence",
-      authors: "Listed on Google Scholar",
-      venue: "Citation details pending verification",
-      doi: "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=q24xX7AAAAAJ&sortby=pubdate&citation_for_view=q24xX7AAAAAJ:KlAtU1dfN6UC"
+      authors: "Anirudh Lakshmi Narasimha Prasad and S. Unnikrishnan",
+      venue: "AIAA Journal, 1-19",
+      doi: "https://doi.org/10.2514/1.J067664"
     },
     {
       year: "2026",
